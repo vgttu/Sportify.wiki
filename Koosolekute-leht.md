@@ -1,4 +1,5 @@
 Sportify
+
 7.02 Esimene koosolek
 Osalejad: Erik, Vladimir, Maria
 Eesmärk: Meeskonna moodustamine
