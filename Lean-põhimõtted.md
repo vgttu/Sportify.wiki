@@ -1,3 +1,5 @@
+Sportify
+
 1. Build quality in- build it in as soon as possible. Pair programming, TDD. Minimize time between stages. Dealing with bugs immediately.
 
 2. Create knowledge- you need to make some specific actions in short term and put some specific things things in place to ensure that you create it. 
