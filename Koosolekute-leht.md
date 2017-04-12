@@ -41,3 +41,25 @@ Osalejad: Erik, Vladimir, Maria
 Eesmärk: Läbitehtud töö analüüs
 Probleem: -
 Tulemus: Ootused vastavad tegelikkusele
+
+14.03 Kaheksas koosolek
+Osalejad: Erik, Vladimir, Maria
+Eesmärk: Teise iteratsiooni plaani kujundamine/ määramine
+Probleem: Palju funktsionaalsuse hulgast valimine
+Tulemus: Plaan on määratud
+
+28.03 Üheksas koosolek
+Osalejad: Erik, Vladimir, Maria
+Eesmärk: Läbitehtud töö analüüs
+Probleem: Töö vajab korrigeerimist
+Tulemus: Uued nõudmised on paika pandud
+
+4.04 Kümnes koosolek
+Osalejad: Erik, Vladimir, Maria
+Eesmärk: Läbitehtud töö analüüs
+Probleem: -
+Tulemus: Tehtud töö vastab plaanile
+
+
+
+
